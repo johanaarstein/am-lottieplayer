@@ -228,9 +228,6 @@ importers:
       '@types/webpack':
         specifier: ^5.28.5
         version: 5.28.5(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(postcss@8.5.34)(svgo@3.3.5)(webpack-cli@5.1.4)
-      '@types/wordpress__block-editor':
-        specifier: ^20.0.0
-        version: 20.0.0(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/a11y':
         specifier: ^5.2.0
         version: 5.2.0
@@ -2582,10 +2579,6 @@ packages:
 
   '@types/webpack@5.28.5':
     resolution: {integrity: sha512-wR87cgvxj3p6D0Crt1r5avwqffqPXUkNlnQ1mjU93G7gCuFjufZR4I6j8cz5g1F1tTYpfOOFvly+cmIQwL9wvw==}
-
-  '@types/wordpress__block-editor@20.0.0':
-    resolution: {integrity: sha512-T/8pV4Gi1kFh9tQYIs42nJldmjDxSw1NjNBA8RjoON3ouTCnCFe/bHPjPOTMDOtqAQ0XUUOw7WX+leTNJmH99Q==}
-    deprecated: This is a stub types definition. @wordpress/block-editor provides its own type definitions, so you do not need this installed.
 
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
@@ -10960,18 +10953,6 @@ snapshots:
       - svgo
       - uglify-js
       - webpack-cli
-
-  '@types/wordpress__block-editor@20.0.0(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@wordpress/block-editor': 20.1.0(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-    transitivePeerDependencies:
-      - '@date-fns/tz'
-      - '@emotion/is-prop-valid'
-      - '@types/react'
-      - '@types/react-dom'
-      - preact-render-to-string
-      - react
-      - react-dom
 
   '@types/ws@8.18.2':
     dependencies:

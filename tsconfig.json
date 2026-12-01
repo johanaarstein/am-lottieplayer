@@ -12,7 +12,6 @@
 			"react",
 			"react-dom",
 			"webpack",
-			"wordpress__block-editor"
 		],
 		"noImplicitAny": false,
 		"allowSyntheticDefaultImports": true,
