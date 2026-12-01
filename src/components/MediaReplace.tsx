@@ -20,7 +20,9 @@ import { upload } from '@wordpress/icons'
 import classNames from 'classnames'
 
 import type {
-  BlockEditor, LottieBlockAttributes, MediaElement
+  BlockEditor,
+  LottieBlockAttributes,
+  MediaElement
 } from '@/types'
 
 import Lottie from '@/assets/Lottie'
@@ -103,8 +105,7 @@ export default function MediaReplace({
       onSelectMedia(media)
       speak(__('The media file has been replaced'))
     },
-    uploadFiles = ({ target }: React.ChangeEvent<HTMLInputElement>,
-      closeMenu: () => void) => {
+    uploadFiles = ({ target }: React.ChangeEvent<HTMLInputElement>, closeMenu: () => void) => {
       try {
         if (!mediaUpload) {
           throw new Error('Media Upload function is not set')
@@ -130,10 +131,8 @@ export default function MediaReplace({
         return
       }
       e.preventDefault()
-      if (
-        e.target instanceof HTMLAnchorElement
-        || e.target instanceof HTMLButtonElement
-      ) {
+      if (e.target instanceof HTMLAnchorElement
+        || e.target instanceof HTMLButtonElement) {
         e.target.click()
       }
     }

@@ -1,7 +1,9 @@
 import type { BlockEditProps } from '@wordpress/blocks'
 
 import {
-  ColorPicker, Panel, PanelBody
+  ColorPicker,
+  Panel,
+  PanelBody
 } from '@wordpress/components'
 import { __ } from '@wordpress/i18n'
 

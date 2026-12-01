@@ -5,8 +5,7 @@ export default function ProFeature() {
     <a
       rel="noreferrer"
       target="_blank"
-      href={__('https://www.aarstein.media/en/am-lottieplayer/pro',
-        'am-lottieplayer')}
+      href={__('https://www.am-lottieplayer.com', 'am-lottieplayer')}
       style={{
         backgroundColor: 'var(--wp-admin-theme-color)',
         borderRadius: '1.5em',

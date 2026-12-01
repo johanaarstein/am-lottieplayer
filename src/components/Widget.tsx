@@ -26,15 +26,13 @@ export default function Widget() {
           </strong>
         </p>
         <p>
-          {__('We\'re proud to announce that we\'ve launched a premium version of this plugin with even more features – like combining & controlling animations in a single file, converting JSON to dotLottie and more.',
-            'am-lottieplayer')}
+          {__('We\'re proud to announce that we\'ve launched a premium version of this plugin with even more features – like combining & controlling animations in a single file, converting JSON to dotLottie and more.', 'am-lottieplayer')}
         </p>
         <a
           rel="noreferrer"
           style={{ color: '#d98f56' }}
           target="_blank"
-          href={__('https://www.aarstein.media/en/am-lottieplayer/pro',
-            'am-lottieplayer')}
+          href={__('https://www.am-lottieplayer.com', 'am-lottieplayer')}
         >
           {__('Read more about AM LottiePlayer PRO here!', 'am-lottieplayer')}
         </a>

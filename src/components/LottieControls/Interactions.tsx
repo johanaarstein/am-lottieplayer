@@ -93,8 +93,7 @@ export default function Interactions({
               id="am-lottieplayer-settings"
               placeholder="#"
               value={attributes.selector}
-              help={__('Anchor tag (id) for an element you want to trigger the animation, either by hover or click.',
-                'am-lottieplayer')}
+              help={__('Anchor tag (id) for an element you want to trigger the animation, either by hover or click.', 'am-lottieplayer')}
               title={(
                 <>
                   <span className="pro-feature" style={{ marginRight: '1em' }}>
@@ -112,8 +111,7 @@ export default function Interactions({
         <SwitchLabel
           id="am-lottieplayer-scroll-settings"
           value={Boolean(attributes.playOnVisible)}
-          title={__('Play on scroll, when visible in viewport',
-            'am-lottieplayer')}
+          title={__('Play on scroll, when visible in viewport', 'am-lottieplayer')}
           onChange={(value) => {
             setAttributes({ playOnVisible: value })
           }}

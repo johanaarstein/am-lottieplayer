@@ -2,7 +2,10 @@ import type DotLottiePlayer from '@aarsteinmedia/dotlottie-player'
 
 import { useSelect } from '@wordpress/data'
 import {
-  useCallback, useEffect, useMemo, useRef
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef
 } from '@wordpress/element'
 
 import type { BlockEditor, LottieBlockAttributes } from '@/types'
@@ -26,8 +29,7 @@ export default function PlayerComponent({
       animationContext: { player },
       setAnimationContext,
     } = usePlayerContext(),
-    { getBlockIndex }: BlockEditor = useSelect(select => select('core/block-editor'),
-      []),
+    { getBlockIndex }: BlockEditor = useSelect(select => select('core/block-editor'), []),
     blockIndex = getBlockIndex(clientId),
     playerRef = useRef<DotLottiePlayer>(null),
     reloadPlayer = useCallback(() => {

@@ -32,7 +32,9 @@ export default function ResizableCover({
       showHandle={showHandle}
       onResizeStart={onResizeStart}
       onResize={(
-        _e, _dir, el
+        _e,
+        _dir,
+        el
       ) => {
         onResize(el.clientHeight)
         if (!isResizing) {
@@ -40,7 +42,9 @@ export default function ResizableCover({
         }
       }}
       onResizeStop={(
-        _e, _dir, el
+        _e,
+        _dir,
+        el
       ) => {
         onResizeStop(el.clientHeight)
         setIsResizing(false)

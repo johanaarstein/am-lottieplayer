@@ -20,8 +20,7 @@ export default function Edit({
   isSelected,
   setAttributes,
 }: Readonly<BlockEditProps<PlayerComponentProps>>) {
-  const isUploadingMedia = isTemporaryMedia(attributes.id,
-    attributes.src || undefined)
+  const isUploadingMedia = isTemporaryMedia(attributes.id, attributes.src || undefined)
 
   return (
     <PlayerWrapper>

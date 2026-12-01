@@ -5,11 +5,9 @@ export default function ProLink() {
     <a
       rel="noreferrer"
       target="_blank"
-      href={__('https://www.aarstein.media/en/am-lottieplayer/pro',
-        'am-lottieplayer')}
+      href={__('https://www.am-lottieplayer.com', 'am-lottieplayer')}
     >
-      {__('Read about additional features in AM LottiePlayer PRO',
-        'am-lottieplayer')}
+      {__('Read about additional features in AM LottiePlayer PRO', 'am-lottieplayer')}
       <sup style={{ verticalAlign: 'super' }}>
         <span
           className="dashicons dashicons-external"

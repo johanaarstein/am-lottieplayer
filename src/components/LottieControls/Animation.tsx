@@ -18,8 +18,7 @@ import SwitchLabel from '@/components/form/SwitchLabel'
 import ProLink from '@/components/ProLink'
 import { usePlayerContext } from '@/hooks/usePlayerContext'
 
-const premiumMessage = __('This feature is only available in the premium version',
-  'am-lottieplayer')
+const premiumMessage = __('This feature is only available in the premium version', 'am-lottieplayer')
 
 export default function Animation({
   attributes,
@@ -59,8 +58,7 @@ export default function Animation({
                 <ProFeature />
               </p>
               <p>
-                {__('This file contains multiple animations. To control each of them individually you need to upgrade to AM LottiePlayer PRO.',
-                  'am-lottieplayer')}
+                {__('This file contains multiple animations. To control each of them individually you need to upgrade to AM LottiePlayer PRO.', 'am-lottieplayer')}
               </p>
             </div>
           )}
@@ -115,8 +113,7 @@ export default function Animation({
           id="am-lottieplayer-subframe-settings"
           title={__('Subframe', 'am-lottieplayer')}
           value={Boolean(subframe)}
-          subTitle={__('Makes the animation smoother, at the cost of RAM usage',
-            'am-lottieplayer')}
+          subTitle={__('Makes the animation smoother, at the cost of RAM usage', 'am-lottieplayer')}
           onChange={(value) => {
             setAttributes({ subframe: value })
           }}
@@ -172,8 +169,7 @@ export default function Animation({
                   id="am-lottieplayer-intermission"
                   placeholder="0"
                   value={intermission}
-                  title={__('Pause between loops, in milliseconds. 1s = 1000',
-                    'am-lottieplayer')}
+                  title={__('Pause between loops, in milliseconds. 1s = 1000', 'am-lottieplayer')}
                   onChange={(val) => {
                     setAttributes({ intermission: val })
                   }}

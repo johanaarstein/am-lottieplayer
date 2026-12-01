@@ -7,16 +7,14 @@ const isRefObject = <T>(value: unknown): value is React.RefObject<T> => {
   return value !== null && typeof value === 'object' && 'current' in value
 }
 
-interface ElementOptions<T> {
-  element?:
-    | Window & typeof globalThis
-    | React.RefObject<T>
-    | Element
-    | ScreenOrientation
-    | Document
-    | null
-    | false
-}
+interface ElementOptions<T> {element?:
+  | Window & typeof globalThis
+  | React.RefObject<T>
+  | Element
+  | ScreenOrientation
+  | Document
+  | null
+  | false}
 
 type EventOptions<T> = EventListenerOptions
   & AddEventListenerOptions
@@ -31,11 +29,10 @@ type EventOptions<T> = EventListenerOptions
  * @param options - The element to add the event listener to. Default is the window.
  */
 
-export function useEventListener<
-  E extends Event = Event,
-  T extends Element | null = Element,
->(
-  eventType: string, callback: EventHandler<E>, options: EventOptions<T>
+export function useEventListener<E extends Event = Event, T extends Element | null = Element>(
+  eventType: string,
+  callback: EventHandler<E>,
+  options: EventOptions<T>
 ) {
   const {
       capture: isCapture,
@@ -76,10 +73,10 @@ export function useEventListener<
           callbackRef.current(e)
         }) as EventListener
 
-			/* AnimationItem::addEventListener is not directly compatible
+      /* AnimationItem::addEventListener is not directly compatible
         with standard Element::addEventListener, but not in a way that
         will cause trouble */
-			;(targetElement as Window).addEventListener(
+      ;(targetElement as Window).addEventListener(
         eventType,
         handler,
         listenerOptions

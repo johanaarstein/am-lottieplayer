@@ -31,16 +31,14 @@ export default function LottieControls({
 
       return {
         ...prev,
-        animations: [
-          {
-            autoplay: attributes.autoplay,
-            direction: attributes.direction,
-            id: attributes.id ?? generatedId,
-            loop: attributes.loop,
-            mode: attributes.mode,
-            speed: attributes.speed,
-          },
-        ],
+        animations: [{
+          autoplay: attributes.autoplay,
+          direction: attributes.direction,
+          id: attributes.id ?? generatedId,
+          loop: attributes.loop,
+          mode: attributes.mode,
+          speed: attributes.speed,
+        }],
       }
     })
   }, [

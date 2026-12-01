@@ -50,9 +50,9 @@ export default function save({ attributes }: BlockSaveProps<PlayerComponentProps
         style={{
           backgroundColor: attributes.background,
           height:
-          attributes.height && typeof attributes.height === 'number'
-            ? `${attributes.height}px`
-            : undefined,
+            attributes.height && typeof attributes.height === 'number'
+              ? `${attributes.height}px`
+              : undefined,
           width: parseWidth(attributes.width),
         }}
       />

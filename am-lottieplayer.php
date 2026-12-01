@@ -12,7 +12,7 @@
  * Description:       The most complete, free Lottie Player plugin! It´s lightweight, versatile and easy to use – and has integrations for Gutenberg, Divi, Elementor, Flatsome and WPBakery.
  * Requires at least: 5.9
  * Requires PHP:      8.0
- * Version:           4.2.8
+ * Version:           4.2.9
  * Plugin URI:        https://www.aarstein.media/en/am-lottieplayer
  * Author:            Aarstein Media
  * Author URI:        https://www.aarstein.media/en
@@ -36,7 +36,7 @@
 
 \defined( 'ABSPATH' ) || exit;
 
-use function AAMD_Lottie\Utility\include_file;
+use AAMD_Lottie\Utility;
 
 if ( ! \class_exists( 'AAMD_Lottie' ) ) {
 
@@ -57,7 +57,7 @@ if ( ! \class_exists( 'AAMD_Lottie' ) ) {
 			define( 'AAMD_LOTTIE_HOMEPAGE', 'https://www.am-lottieplayer.com' );
 			define( 'AAMD_LOTTIE_IS_PRO', false );
 
-			define( 'AAMD_LOTTIE_VERSION', '4.2.8' );
+			define( 'AAMD_LOTTIE_VERSION', '4.2.9' );
 
 			if ( ! defined( 'WP_ENV' ) ) {
 				// Used to check for 'development' or 'production'
@@ -67,10 +67,10 @@ if ( ! \class_exists( 'AAMD_Lottie' ) ) {
 			// Include utility functions
 			include_once AAMD_LOTTIE_PATH . 'includes/utils.php';
 
-			include_file( 'media' );
-			include_file( 'builders/builder' );
+			Utility::include_file( 'media' );
+			Utility::include_file( 'builders/builder' );
 			if ( is_admin() ) {
-				include_file( 'admin' );
+				Utility::include_file( 'admin' );
 			}
 		}
 	}

@@ -17,7 +17,10 @@ export const debounce = <A extends unknown[]>(callBack: (...args: A) => unknown,
     }
   },
   isModifierKey = ({
-    ctrlKey, key, metaKey, shiftKey
+    ctrlKey,
+    key,
+    metaKey,
+    shiftKey
   }: React.KeyboardEvent) =>
     shiftKey
     || key === 'End'
@@ -26,13 +29,15 @@ export const debounce = <A extends unknown[]>(callBack: (...args: A) => unknown,
     || key === 'Tab'
     || key === 'Enter'
     || key === 'Delete'
-    || ((ctrlKey || metaKey) && ['a',
+    || ((ctrlKey || metaKey) && [
+      'a',
       'c',
       'v',
       'x',
       'z',
       't',
-      'r'].includes(key)),
+      'r'
+    ].includes(key)),
   isNumericInput = ({ key }: React.KeyboardEvent) =>
     Number(key) >= 0 && Number(key) <= 9,
   isTouch = () => 'ontouchstart' in window,

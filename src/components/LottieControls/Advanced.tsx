@@ -27,15 +27,13 @@ export default function Advanced({
             <ProFeature />
           </>
         )}
-        options={[
-          {
-            label: 'SVG',
-            value: 'svg',
-          }, {
-            label: 'Canvas',
-            value: 'canvas',
-          },
-        ]}
+        options={[{
+          label: 'SVG',
+          value: 'svg',
+        }, {
+          label: 'Canvas',
+          value: 'canvas',
+        }]}
         onChange={() => {
           console.warn('This feature is only available in the premium version')
         }}
@@ -43,8 +41,7 @@ export default function Advanced({
       <TextareaControl
         label={__('Description', 'am-lottieplayer')}
         value={description}
-        help={__('Describe the animation. This is helpful for screen readers and search engines.',
-          'am-lottieplayer')}
+        help={__('Describe the animation. This is helpful for screen readers and search engines.', 'am-lottieplayer')}
         onChange={(value) => {
           setAttributes({ description: value })
         }}

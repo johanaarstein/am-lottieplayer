@@ -41,17 +41,23 @@ export default function BoomerangLottie({
     }
 
   useEventListener(
-    'scroll', touchScroll, {
+    'scroll',
+    touchScroll,
+    {
       capture: true,
       passive: true,
     }
   )
 
   useEventListener(
-    'mouseover', mouseOver, { element: boomerangRef }
+    'mouseover',
+    mouseOver,
+    { element: boomerangRef }
   )
   useEventListener(
-    'mouseout', mouseOut, { element: boomerangRef }
+    'mouseout',
+    mouseOut,
+    { element: boomerangRef }
   )
 
   return (

@@ -20,15 +20,11 @@ import '@/lottiecover/editor.css'
 import PlayerWrapper from '@/context/PlayerProvider'
 import { isTemporaryMedia } from '@/utils/media'
 
-const getInnerBlocksTemplate = (attributes: object) => [
-  [
-    'core/paragraph', {
-      align: 'center',
-      placeholder: __('Write title…', 'am-lottieplayer'),
-      ...attributes,
-    },
-  ],
-]
+const getInnerBlocksTemplate = (attributes: object) => [['core/paragraph', {
+  align: 'center',
+  placeholder: __('Write title…', 'am-lottieplayer'),
+  ...attributes,
+}]]
 
 export default function Edit({
   attributes,
@@ -40,9 +36,7 @@ export default function Edit({
   toggleSelection,
 }: Readonly<BlockCoverEditProps>) {
   const {
-      allowedBlocks = ['core/paragraph',
-        'core/heading',
-        'core/buttons'],
+      allowedBlocks = ['core/paragraph', 'core/heading', 'core/buttons'],
       background,
       fullscreen,
       height,
@@ -61,8 +55,7 @@ export default function Edit({
       const { getBlock } = select(blockEditorStore)
 
       return Boolean(getBlock(clientId)?.innerBlocks.length)
-    },
-    [clientId])
+    }, [clientId])
 
   let innerBlocksTemplate
 
@@ -70,13 +63,12 @@ export default function Edit({
     innerBlocksTemplate = getInnerBlocksTemplate({ fontSize: 'large' })
   }
 
-  const innerBlocksProps = useInnerBlocksProps({ className: 'wp-block-gb-lottiecover__inner-container' },
-    {
-      allowedBlocks,
-      template: innerBlocksTemplate,
-      templateInsertUpdatesSelection: true,
-      templateLock,
-    })
+  const innerBlocksProps = useInnerBlocksProps({ className: 'wp-block-gb-lottiecover__inner-container' }, {
+    allowedBlocks,
+    template: innerBlocksTemplate,
+    templateInsertUpdatesSelection: true,
+    templateLock,
+  })
 
   return (
     <PlayerWrapper>
@@ -90,8 +82,7 @@ export default function Edit({
       />
       <div
         {...blockProps}
-        className={classNames({ 'is-placeholder': isPlaceholder },
-          blockProps.className)}
+        className={classNames({ 'is-placeholder': isPlaceholder }, blockProps.className)}
         style={{
           ...style,
           ...blockProps.style,

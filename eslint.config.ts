@@ -2,7 +2,9 @@ import type { Plugin } from '@eslint/core'
 
 import eslintReact from '@eslint-react/eslint-plugin'
 import {
-  fixupPluginRules, fixupConfigRules, type FixupConfigArray
+  fixupPluginRules,
+  fixupConfigRules,
+  type FixupConfigArray
 } from '@eslint/compat'
 import eslintJs from '@eslint/js'
 import preferEarlyReturn from '@regru/eslint-plugin-prefer-early-return'
@@ -167,35 +169,29 @@ export default defineConfig([
       ...reactHooks.configs.flat['recommended-latest'].rules,
       ...sonarConfigs.recommended.rules,
       '@regru/prefer-early-return/prefer-early-return': [2, { maximumStatements: 1 }],
-      '@stylistic/array-element-newline': [1, { minItems: 3 }],
       '@stylistic/brace-style': [1, '1tbs'],
       '@stylistic/comma-dangle': [1, 'only-multiline'],
       '@stylistic/comma-spacing': 1,
+      '@stylistic/curly-newline': 1,
       '@stylistic/function-call-spacing': 1,
-      '@stylistic/function-paren-newline': 0, // [1, { minItems: 3 }],
       '@stylistic/indent': [1, 2],
       '@stylistic/indent-binary-ops': [1, 2],
-      '@stylistic/jsx-quotes': [1, 'prefer-double'],
       '@stylistic/key-spacing': 1,
-      '@stylistic/lines-between-class-members': [1, {
-        enforce: [
-          {
-            blankLine: 'always',
-            next: 'method',
-            prev: 'method'
-          }
-        ]
+      '@stylistic/linebreak-style': 1,
+      '@stylistic/lines-between-class-members': [1, {enforce: [{
+        blankLine: 'always',
+        next: 'method',
+        prev: 'method'
+      }]}],
+      '@stylistic/list-style': [1, {
+        multiLine: { minItems: 3 },
+        overrides: { '{}': { multiLine: { minItems: 2 }, singleLine: { spacing: 'always' } } },
+        singleLine: { maxItems: 3, spacing: 'never' },
       }],
       '@stylistic/no-extra-parens': 1,
       '@stylistic/no-multi-spaces': 1,
       '@stylistic/no-multiple-empty-lines': 1,
       '@stylistic/no-trailing-spaces': 1,
-      '@stylistic/object-curly-newline': [1, {
-        minProperties: 3,
-        multiline: true
-      }],
-      '@stylistic/object-curly-spacing': [1, 'always'],
-      '@stylistic/object-property-newline': 1,
       '@stylistic/padding-line-between-statements': [
         2,
         {
@@ -330,14 +326,12 @@ export default defineConfig([
         enforceForJSX: true
       }],
       '@typescript-eslint/no-unused-private-class-members': 2,
-      '@typescript-eslint/no-unused-vars': [
-        2, {
-          argsIgnorePattern: '^_',
-          caughtErrors: 'none',
-          caughtErrorsIgnorePattern: '^_',
-          varsIgnorePattern: '^_',
-        },
-      ],
+      '@typescript-eslint/no-unused-vars': [2, {
+        argsIgnorePattern: '^_',
+        caughtErrors: 'none',
+        caughtErrorsIgnorePattern: '^_',
+        varsIgnorePattern: '^_',
+      }],
       '@typescript-eslint/no-use-before-define': [2, {
         classes: false,
         functions: false
@@ -346,12 +340,8 @@ export default defineConfig([
       '@typescript-eslint/prefer-nullish-coalescing': [2, { ignorePrimitives: true }],
       '@typescript-eslint/prefer-optional-chain': 2,
       '@typescript-eslint/prefer-string-starts-ends-with': 2,
-      '@typescript-eslint/restrict-template-expressions': [
-        2, { allowNumber: true },
-      ],
-      '@typescript-eslint/switch-exhaustiveness-check': [
-        2, { considerDefaultExhaustiveForUnions: true },
-      ],
+      '@typescript-eslint/restrict-template-expressions': [2, { allowNumber: true }],
+      '@typescript-eslint/switch-exhaustiveness-check': [2, { considerDefaultExhaustiveForUnions: true }],
       '@typescript-eslint/unbound-method': 0,
       '@typescript-eslint/use-unknown-in-catch-callback-variable': 0,
       'arrow-return-style/arrow-return-style': 0,
@@ -365,15 +355,9 @@ export default defineConfig([
       'import-x/no-duplicates': [2, { 'prefer-inline': true }],
       'import-x/no-named-as-default': 2,
       'import-x/no-useless-path-segments': [2, { noUselessIndex: true }],
-      'no-console': [2, {
-        allow: ['error',
-          'warn',
-          'info']
-      }],
+      'no-console': [2, { allow: ['error', 'warn', 'info'] }],
       'no-plusplus': 0,
-      'no-restricted-globals': [2,
-        'event',
-        'fdescribe'],
+      'no-restricted-globals': [2, 'event', 'fdescribe'],
       'no-restricted-syntax/noAccessModifiers': 0,
       'no-restricted-syntax/noClasses': 0,
       'no-restricted-syntax/noEnums': 0,
@@ -463,9 +447,7 @@ export default defineConfig([
     rules: { 'import-x/no-default-export': 0 }
   },
   {
-    files: [
-      '**/tests/**/*.ts'
-    ],
+    files: ['**/tests/**/*.ts'],
     rules: { 'sonarjs/no-hardcoded-passwords': 0 }
   }
 ])
